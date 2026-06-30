@@ -1,0 +1,42 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: "Anjali Menon",
+    location: "Kakkanad, Kochi",
+    rating: 5,
+    text: "Fab Interiors transformed our apartment into a dream home. Their attention to detail and quality of work is exceptional. Highly recommended for anyone looking for premium interiors in Kochi.",
+    project: "Residential Interior",
+  },
+  {
+    id: 2,
+    name: "Rajesh Kumar",
+    location: "Edapally, Kochi",
+    rating: 5,
+    text: "We entrusted Fab Interiors with our 6,000 sqft office space and they delivered beyond expectations. Professional team, timely completion, and stunning results.",
+    project: "Office Interior",
+  },
+  {
+    id: 3,
+    name: "Priya Nair",
+    location: "Kaloor, Kochi",
+    rating: 5,
+    text: "From the modular kitchen to the bedroom wardrobes, every element was crafted with care. The 3D design process made it easy to visualize before execution.",
+    project: "Modular Kitchen & Wardrobes",
+  },
+  {
+    id: 4,
+    name: "Mohammed Shafi",
+    location: "Ernakulam",
+    rating: 5,
+    text: "Outstanding commercial interior work. Fab Interiors handled everything — flooring, ceiling, workstations — with remarkable professionalism. A true one-stop partner.",
+    project: "Commercial Interior",
+  },
+  {
+    id: 5,
+    name: "Deepa Thomas",
+    location: "Kochi",
+    rating: 5,
+    text: "Eleven years of experience truly shows in their work. Modern designs, premium finishes, and a customer-first approach. Our living room looks absolutely stunning.",
+    project: "Living Room Design",
+  },
+];

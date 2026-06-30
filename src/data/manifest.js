@@ -1,0 +1,103 @@
+export const manifest = [
+  {
+    id: 0,
+    src: "/media/gallery/ig-00.jpg",
+    type: "image",
+    caption: "ഹാപ്പി വിഷു!",
+    postIndex: 0,
+  },
+  {
+    id: 1,
+    src: "/media/gallery/ig-01.jpg",
+    type: "image",
+    caption: "",
+    postIndex: 1,
+  },
+  {
+    id: 2,
+    src: "/media/gallery/ig-02.jpg",
+    type: "image",
+    caption: "",
+    postIndex: 2,
+  },
+  {
+    id: 3,
+    src: "/media/gallery/ig-03.jpg",
+    type: "image",
+    caption: "🌹🌹🌹🌹",
+    postIndex: 3,
+  },
+  {
+    id: 4,
+    src: "/media/gallery/ig-04.mp4",
+    type: "video",
+    caption:
+      "Ongoing project.... 5000 sqft commercial interior work. Flooring plumbing #commercialinteriors #kochi",
+    postIndex: 4,
+  },
+  {
+    id: 5,
+    src: "/media/gallery/ig-05.jpg",
+    type: "image",
+    caption: "Wooden Cane Chair — timeless charm for your space.",
+    postIndex: 5,
+  },
+  {
+    id: 6,
+    src: "/media/gallery/ig-06.jpg",
+    type: "image",
+    caption: "Wooden Cane Chair collection.",
+    postIndex: 5,
+  },
+  {
+    id: 7,
+    src: "/media/gallery/ig-07.jpg",
+    type: "image",
+    caption: "Wooden Cane Chair detail.",
+    postIndex: 5,
+  },
+  {
+    id: 8,
+    src: "/media/gallery/ig-08.jpg",
+    type: "image",
+    caption: "Fab interiors",
+    postIndex: 6,
+  },
+  {
+    id: 9,
+    src: "/media/gallery/ig-09.jpg",
+    type: "image",
+    caption: "",
+    postIndex: 7,
+  },
+  {
+    id: 10,
+    src: "/media/gallery/ig-10.mp4",
+    type: "video",
+    caption: "Ongoing project at Ernakulam — Fab Interiors complete interior partner.",
+    postIndex: 8,
+  },
+  {
+    id: 11,
+    src: "/media/gallery/ig-11.mp4",
+    type: "video",
+    caption: "Ongoing project at Edapally — FAB INTERIORS.",
+    postIndex: 9,
+  },
+  {
+    id: 12,
+    src: "/media/gallery/ig-12.mp4",
+    type: "video",
+    caption:
+      "Commercial interior work in progress in Kaloor — 9000 sqft. YOUR one-stop interior partner.",
+    postIndex: 10,
+  },
+  {
+    id: 13,
+    src: "/media/gallery/ig-13.mp4",
+    type: "video",
+    caption:
+      "Commercial interior work in progress — 270 workstations, 6000 sqft. FAB INTERIORS.",
+    postIndex: 11,
+  },
+];
